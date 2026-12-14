@@ -64,9 +64,9 @@ jobs:
 
       - name: Install Android components
         run: |
-          sdkmanager "platforms;android-36" "ndk;27.1.12297006"
-          echo "ANDROID_NDK_HOME=$ANDROID_HOME/ndk/27.1.12297006" >> "$GITHUB_ENV"
-          echo "NDK_ROOT=$ANDROID_HOME/ndk/27.1.12297006" >> "$GITHUB_ENV"
+          sdkmanager "platforms;android-36" "ndk;30.0.16248370"
+          echo "ANDROID_NDK_HOME=$ANDROID_HOME/ndk/30.0.16248370" >> "$GITHUB_ENV"
+          echo "NDK_ROOT=$ANDROID_HOME/ndk/30.0.16248370" >> "$GITHUB_ENV"
 
       - name: Set up Gradle cache
         uses: gradle/actions/setup-gradle@v4
@@ -81,7 +81,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: .cache/vcpkg-binary
-          key: vcpkg-android-r27b-${{ steps.vcpkg.outputs.baseline }}
+          key: vcpkg-android-ndk30-${{ steps.vcpkg.outputs.baseline }}
 
       - name: Build release AAR
         run: ./scripts/build-aar.sh --stacktrace

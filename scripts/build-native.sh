@@ -24,7 +24,7 @@ fi
 
 ANDROID_NDK_HOME="${ANDROID_NDK_HOME:-${NDK_ROOT:-}}"
 if [[ -z "${ANDROID_NDK_HOME}" || ! -f "${ANDROID_NDK_HOME}/build/cmake/android.toolchain.cmake" ]]; then
-    echo "Set ANDROID_NDK_HOME or NDK_ROOT to Android NDK r27b (27.1.12297006) or newer." >&2
+    echo "Set ANDROID_NDK_HOME or NDK_ROOT to Android NDK 30.0.16248370." >&2
     exit 1
 fi
 export ANDROID_NDK_HOME

@@ -8,7 +8,7 @@ The AAR contains `libmega.so` for `armeabi-v7a`, `arm64-v8a`, `x86`, and `x86_64
 
 - JDK 21
 - Android SDK 36
-- Android NDK r27b (`27.1.12297006`) or newer
+- Android NDK `30.0.16248370` (the release workflow pins this version; NDKs older than r30 may not ship a matching `clang-scan-deps`)
 - CMake 3.20 or newer
 - SWIG, Git, and standard C/C++ build tools
 
@@ -25,7 +25,7 @@ Set `ANDROID_NDK_HOME` (or `NDK_ROOT`) to the NDK directory. The build script cr
 ```bash
 git clone --recurse-submodules <repository-url>
 cd mega-sdk-aar
-export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/27.1.12297006"
+export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/30.0.16248370"
 ./scripts/build-aar.sh
 ```
 
